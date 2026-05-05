@@ -1,0 +1,22 @@
+{
+  "name": "accident-voice-agent",
+  "version": "1.0.0",
+  "description": "Accident Emergency Voice Agent",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test:briefing": "node test/testOpenAIBriefing.js",
+    "test:trigger": "node test/testTrigger.js"
+  },
+  "dependencies": {
+    "openai": "^4.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "twilio": "^5.4.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
